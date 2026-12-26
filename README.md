@@ -3,6 +3,7 @@
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Rust 1.95.0](https://img.shields.io/badge/Rust-1.95.0-orange?logo=rust&logoColor=white)](https://www.rust-lang.org/)
 [![Bubble core v1.0.1](https://img.shields.io/badge/Bubble%20core-v1.0.1-238636)](https://github.com/chopmob-cloud/algovoi-bubble/releases/tag/v1.0.1)
+[![Tag v0.1.2](https://img.shields.io/github/v/tag/chopmob-cloud/algovoi-bubble-production-rust?label=tag)](https://github.com/chopmob-cloud/algovoi-bubble-production-rust/releases/tag/v0.1.2)
 
 Rust port of the `algovoi-bubble-production` 0.1.2 control overlay. It consumes
 the pinned AlgoVoi Bubble v1.0.1 core without changing the ERA KDF, the seal
