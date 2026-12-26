@@ -1,0 +1,43 @@
+# SPDX-License-Identifier: Apache-2.0
+
+[package]
+name = "algovoi-bubble-production"
+version = "0.1.2"
+edition = "2021"
+license = "Apache-2.0"
+description = "Rust port of the algovoi-bubble-production 0.1.2 overlay bound to frozen Bubble core v1.0.1"
+repository = "https://github.com/chopmob-cloud/algovoi-bubble-production-rust"
+readme = "README.md"
+rust-version = "1.95.0"
+keywords = ["bubble", "algorand", "pqc", "hybrid-signatures", "key-management"]
+categories = ["cryptography", "authentication", "command-line-utilities"]
+
+[lib]
+name = "algovoi_bubble_production"
+path = "src/lib.rs"
+
+[dependencies]
+aes-gcm = "=0.11.1"
+base64 = "=0.23.1"
+ed25519-dalek = "=3.0.0"
+getrandom = "=0.4.4"
+hkdf = "=0.13.0"
+hmac = "=0.13.0"
+ml-dsa = { version = "=0.1.3", default-features = false, features = ["alloc", "zeroize"] }
+num-bigint = "=0.5.1"
+p256 = { version = "=0.14.0", default-features = false, features = ["ecdsa", "std"] }
+p384 = { version = "=0.14.0", default-features = false, features = ["ecdsa", "std"] }
+p521 = { version = "=0.14.1", default-features = false, features = ["ecdsa", "std"] }
+rustls = { version = "=0.23.35", default-features = false, features = ["ring", "std", "tls12"] }
+rustls-pemfile = "=2.2.0"
+sha1 = "=0.11.0"
+sha2 = "=0.11.3"
+thiserror = "=2.0.24"
+webpki-roots = "=1.0.12"
+zeroize = "=1.9.2"
+
+[target.'cfg(unix)'.dependencies]
+rustix = { version = "=1.1.5", features = ["fs", "net", "process"] }
+
+[target.'cfg(windows)'.dependencies]
+same-file = "=1.0.6"
