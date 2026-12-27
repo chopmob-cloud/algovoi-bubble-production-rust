@@ -154,6 +154,7 @@ Part of the AlgoVoi **security** category: [browse the security category](https:
 - [`algovoi-bubble-production`](https://github.com/chopmob-cloud/algovoi-bubble-production): the Python reference this port is bound to
 - [`algovoi-bubble-production-ts`](https://github.com/chopmob-cloud/algovoi-bubble-production-ts): the completed TypeScript sibling port
 - [`algovoi-bubble-production-go`](https://github.com/chopmob-cloud/algovoi-bubble-production-go): the completed Go sibling port
+- [`algovoi-bubble-production-dotnet`](https://github.com/chopmob-cloud/algovoi-bubble-production-dotnet): the completed C#/.NET sibling port
 - [`algovoi-agent-trust-bench`](https://github.com/chopmob-cloud/algovoi-agent-trust-bench): the open adversarial x402 security test suite
 - [`algovoi-secure-hub`](https://github.com/chopmob-cloud/algovoi-secure-hub): the self-hosted security and trust hub
 - [`algovoi-advisories`](https://github.com/chopmob-cloud/algovoi-advisories): Public security advisories for AlgoVoi software and services
